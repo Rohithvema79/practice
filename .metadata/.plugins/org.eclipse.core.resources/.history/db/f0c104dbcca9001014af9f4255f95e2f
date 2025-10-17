@@ -1,0 +1,4 @@
+package com.klef.moviebackend.controller;
+
+public class MovieController {
+}
