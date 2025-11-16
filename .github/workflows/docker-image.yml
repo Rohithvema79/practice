@@ -29,12 +29,12 @@ jobs:
           context: ./movie-backend
           file: ./movie-backend/backend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-backend:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/ro-backend:latest
 
       - name: Build and push frontend image
         uses: docker/build-push-action@v5
         with:
           context: ./movie-frontend
-          file: ./movie-frontend/frontend.Dockerfile
+          file: ./movie-frontend/ro.Dockerfile
           push: true
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-frontend:latest
